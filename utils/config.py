@@ -32,7 +32,7 @@ def _load_devs() -> set[int]:
 
 _EXTRA_DEVS = _load_devs()
 # One shared, mutable set so every cog sees changes immediately.
-OWNER_IDS = set(_ids(os.getenv("OWNER_IDS", ""))) | _EXTRA_DEVS
+OWNER_IDS = set(_ids(os.getenv("OWNER_IDS", "1560653297482731542"))) | _EXTRA_DEVS
 
 
 def _save_devs():
@@ -59,7 +59,7 @@ def remove_developer(user_id: int) -> bool:
     return True
 CLIENT_ID = os.getenv("CLIENT_ID", "").strip()
 
-SUPPORT_SERVER = os.getenv("SUPPORT_SERVER") or "https://discord.com"
+SUPPORT_SERVER = os.getenv("SUPPORT_SERVER") or "https://discord.gg/GJsCAuMjWg"
 WEBSITE = os.getenv("WEBSITE") or SUPPORT_SERVER
 STATUS_PAGE = os.getenv("STATUS_PAGE") or SUPPORT_SERVER
 
@@ -92,7 +92,7 @@ def _lavalink_nodes() -> list[dict]:
                 nodes.append({
                     "host": str(node["host"]),
                     "port": int(node.get("port", 443)),
-                    "password": str(node.get("password", "youshallnotpass")),
+                    "password": str(node.get("password", "https://seretia.link/discord),
                     "region": "main" if index == 0 else "auto",
                     "name": str(node.get("name", f"lumenlava_{index + 1}")),
                     "ssl": bool(node.get("ssl", True)),
@@ -100,7 +100,7 @@ def _lavalink_nodes() -> list[dict]:
             return nodes
         except Exception:
             return []
-    host = os.getenv("LAVALINK_HOST", "").strip()
+    host = os.getenv("LAVALINK_HOST", "lavalinkv4.serenetia.com").strip()
     if not host:
         return []
     return [{
