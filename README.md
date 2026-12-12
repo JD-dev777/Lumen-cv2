@@ -1,7 +1,7 @@
 <h1 align="center">Lumen-Cv2</h1>
 
 
-<img width="1919" height="1079" alt="image" src="https://github.com/JD-dev777/Kuroo-aio/blob/main/assets/branding/banner.png" />
+<img width="1919" height="1079" alt="image" src="https://github.com/JD-dev777/Lumen-cv2/blob/main/Brand/Lumen.png" />
 
 <p align="center">
   An all-in-one Discord bot built with <b>discord.py</b>.<br>
