@@ -1,5 +1,7 @@
 <h1 align="center">Lumen-Cv2</h1>
 
+https://github.com/JD-dev777/Lumen-cv2/blob/main/Brand/Lumen.png
+
 <p align="center">
   An all-in-one Discord bot built with <b>discord.py</b>.<br>
   Moderation, security, tickets, giveaways, music and more, in a single bot.
